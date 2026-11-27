@@ -9,7 +9,7 @@
   <a href="https://github.com/greqone">GitHub</a>
 </p>
 
-## Built and shipped
+## Projects
 
 <table>
   <tr>
