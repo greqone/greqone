@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Grzegorz Nowosielski (@greqone) — MagicBoar. Automating the people who automate the tests.">
+  <img src="assets/hero.webp" width="100%" alt="Grzegorz Nowosielski (@greqone) — MagicBoar. Automating the people who automate the tests.">
 </p>
 
 <p align="center">
